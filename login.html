@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <h1 style="color: #01427a;">Login</h1>
+    <form method="POST" action="/login">
+        <label for="special_code">ID:</label>
+        <input type="text" name="special_code" required><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" required><br>
+
+        <input type="submit" value="Login">
+    </form>
+    <a href="/">Go to Home</a>
+</body>
+</html>
